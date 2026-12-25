@@ -1,3 +1,7 @@
+## 0.0.11
+
+- Optimizes hosted version listing parsing, ETag cache reuse, and version lookups (https://github.com/dart-lang/pub/pull/4992)
+
 ## 0.0.10
 
 - Upgrades to commit `90bb91c90cc8edc0d32693f16a4075be6b1e4fce`
